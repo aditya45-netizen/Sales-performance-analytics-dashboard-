@@ -48,27 +48,17 @@ Analyzing sales performance across regions.
 Comparing sales executive performance.
 Tracking monthly sales trends.
 Presenting business KPIs through dashboard visualizations.
-Dashboard Previews
-Sales Executive Performance Dashboard
+## Dashboard Previews
 
-!Sales Executive Dashboard
+### Sales Executive Dashboard
+<img src="Screenshots/sales-executive-dashboard.png" width="900">
 
-Sales Performance Dashboard – Power BI
+### Power BI Sales Dashboard
+<img src="Screenshots/sales-performance-dashboard.png" width="900">
 
-!Sales Performance Dashboard
+### Regional Sales Dashboard
+<img src="Screenshots/regional-sales-dashboard.png" width="900">
 
-Regional Sales Dashboard
-
-!Regional Sales Dashboard
-
-Project Folder Structure
-text
-Sales-Performance-Analysis/
-│
-├── README.md
-├── Dashboards/
-├── Screenshots/
-└── Documentation/
 
 How to View the Project
 Clone or download this repository.
@@ -83,6 +73,5 @@ The dashboards are intended to demonstrate my learning progress and data visuali
 
 Author
 Aditya Bengiri
-Your Name
 
 Aspiring Data Analyst | Excel | Power BI
