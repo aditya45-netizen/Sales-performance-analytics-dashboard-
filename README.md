@@ -1,7 +1,9 @@
 Sales Performance Analysis Dashboard | Excel & Power BI
-
 Project Overview
-This is a practice project created to improve my skills in data analysis and dashboard development using Microsoft Excel and Power BI.The project includes three sales performance dashboards designed to explore sales data, analyze business performance, and practice data visualization techniques.
+
+This is a practice project created to improve my skills in data analysis and dashboard development using Microsoft Excel and Power BI.
+
+The project includes three sales performance dashboards designed to explore sales data, analyze business performance, and practice data visualization techniques.
 
 Dashboards Included
 1. Sales Executive Performance Dashboard (2025–26)
@@ -48,17 +50,27 @@ Analyzing sales performance across regions.
 Comparing sales executive performance.
 Tracking monthly sales trends.
 Presenting business KPIs through dashboard visualizations.
-## Dashboard Previews
+Dashboard Previews
+Sales Executive Performance Dashboard
 
-### Sales Executive Dashboard
-<img src="Screenshots/sales-executive-dashboard.png" width="900">
+!Sales Executive Dashboard
 
-### Power BI Sales Dashboard
-<img src="Screenshots/sales-performance-dashboard.png" width="900">
+Sales Performance Dashboard – Power BI
 
-### Regional Sales Dashboard
-<img src="Screenshots/regional-sales-dashboard.png" width="900">
+!Sales Performance Dashboard
 
+Regional Sales Dashboard
+
+!Regional Sales Dashboard
+
+Project Folder Structure
+text
+Sales-Performance-Analysis/
+│
+├── README.md
+├── Dashboards/
+├── Screenshots/
+└── Documentation/
 
 How to View the Project
 Clone or download this repository.
@@ -71,7 +83,9 @@ This project was developed for practice and learning purposes to gain hands-on e
 
 The dashboards are intended to demonstrate my learning progress and data visualization skills.
 
-Author:
+Author: 
 Aditya Bengiri
+
+Your Name
 
 Aspiring Data Analyst | Excel | Power BI
