@@ -54,7 +54,8 @@ Presenting business KPIs through dashboard visualizations.
 
 ### 1. Sales Executive Dashboard
 
-<img width="946" height="446" alt="sales-executive-dashboard-2025-26" src="https://github.com/user-attachments/assets/428321da-a564-4908-8fd9-e3e99605ee69" />
+<img width="935" height="446" alt="regional-sales-dasboard-2025" src="https://github.com/user-attachments/assets/a3505e98-73ac-4b68-89b4-091b16eb2435" />
+
 
 ### 2. Power BI Sales Dashboard
 
@@ -62,7 +63,8 @@ Presenting business KPIs through dashboard visualizations.
 
 ### 3. Regional Sales Dashboard
 
-<img width="935" height="446" alt="regional-sales-dasboard-2025" src="https://github.com/user-attachments/assets/a3505e98-73ac-4b68-89b4-091b16eb2435" />
+<img width="946" height="446" alt="sales-executive-dashboard-2025-26" src="https://github.com/user-attachments/assets/428321da-a564-4908-8fd9-e3e99605ee69" />
+
 
 How to View the Project
 Clone or download this repository.
