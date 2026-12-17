@@ -54,23 +54,15 @@ Presenting business KPIs through dashboard visualizations.
 
 ### 1. Sales Executive Dashboard
 
-![Sales Executive Dashboard](./Screenshots/sales-executive-dashboard.png)
+<img width="946" height="446" alt="sales-executive-dashboard-2025-26" src="https://github.com/user-attachments/assets/428321da-a564-4908-8fd9-e3e99605ee69" />
 
 ### 2. Power BI Sales Dashboard
 
-![Power BI Sales Dashboard](./Screenshots/sales-performance-dashboard.png)
+<img width="905" height="506" alt="sales-dashboard-2025" src="https://github.com/user-attachments/assets/79097705-9524-4364-a9ca-d19cfdedaa8e" />
 
 ### 3. Regional Sales Dashboard
 
-![Regional Sales Dashboard](./Screenshots/regional-sales-dashboard.png)
-Project Folder Structure
-text
-Sales-Performance-Analysis/
-│
-├── README.md
-├── Dashboards/
-├── Screenshots/
-└── Documentation/
+<img width="935" height="446" alt="regional-sales-dasboard-2025" src="https://github.com/user-attachments/assets/a3505e98-73ac-4b68-89b4-091b16eb2435" />
 
 How to View the Project
 Clone or download this repository.
@@ -78,9 +70,7 @@ Open the Excel dashboard files using Microsoft Excel.
 Open the Power BI file using Power BI Desktop.
 Explore the available charts, filters, and visualizations.
 About This Project
-
 This project was developed for practice and learning purposes to gain hands-on experience with Microsoft Excel and Power BI.
-
 The dashboards are intended to demonstrate my learning progress and data visualization skills.
 
 Author: 
