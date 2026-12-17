@@ -86,6 +86,4 @@ The dashboards are intended to demonstrate my learning progress and data visuali
 Author: 
 Aditya Bengiri
 
-Your Name
-
 Aspiring Data Analyst | Excel | Power BI
