@@ -71,7 +71,7 @@ This project was developed for practice and learning purposes to gain hands-on e
 
 The dashboards are intended to demonstrate my learning progress and data visualization skills.
 
-Author
+Author:
 Aditya Bengiri
 
 Aspiring Data Analyst | Excel | Power BI
