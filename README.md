@@ -59,6 +59,7 @@ Presenting business KPIs through dashboard visualizations.
 
 ### 2. Power BI Sales Dashboard
 
+<img width="903" height="507" alt="sales-dashboard-2025" src="https://github.com/user-attachments/assets/aff81b15-ead5-4c4b-a486-fe98e04eb4b2" />
 
 ### 3. Regional Sales Dashboard
 
